@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quicksand", sans-serif;
+}
+body{
+    background: #2b5876;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #4e4376, #2b5876);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #4e4376, #2b5876); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+.stopwatch{
+    width: 90%;
+    max-width: 600px;
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(../imgs/stopwatch_bg.jpeg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    text-align: center;
+    padding: 40px 0;
+    color: #fff;
+    margin: 200px auto 0;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.2);
+}
+.stopwatch h1{
+    margin-top: 60px;
+    margin-bottom: 40px;
+    font-size: 65px;
+    font-weight: 400;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.buttons i{
+    width: 60px;
+    margin: 0 20px;
+    cursor: pointer;
+    border: 2px solid #a198c5af;
+    padding: 18px 10px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+.buttons i:nth-child(2){
+    font-size: 30px;
+    width: 80px;
+    height: 80px;
+    padding: 22px 16px;
+    background: #4a3d7c;
+}
